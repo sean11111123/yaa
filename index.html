@@ -816,14 +816,14 @@
 
 <div class="ui" id="ui">
   <header class="hero">
-    <h1 class="hero__title" id="heroTitle"><span class="sr-only">Merry Christmas 鸭梨</span></h1>
-    <p class="hero__sub">拖动可以拖视角哦（不然我不白做了（超小声））</p>
+    <h1 class="hero__title" id="heroTitle"><span class="sr-only">Merry Christmas 鸭梨🍐</span></h1>
+    <p class="hero__sub">可以拖视角看圣诞树的哦哦（不然我不白做了（超小声））</p>
   </header>
 
   <div class="tree-space" id="treeSpace" aria-hidden="true"></div>
 
   <section class="gift-area" aria-label="这有三份圣诞礼物">
-      <div class="gifts" role="group" aria-label="点击礼物盒拆开看看嘻嘻">
+      <div class="gifts" role="group" aria-label="点击礼物盒可以拆开看看嘻嘻">
         <button class="gift gift--1" type="button" data-gift="1" aria-expanded="false" aria-controls="blessing" aria-label="拆开礼物一">
           <span class="gift__halo" aria-hidden="true"></span>
           <span class="gift__box" aria-hidden="true">
@@ -937,12 +937,7 @@
 </div>
 
 <script>
-/* ============================================================
-   只改这里：三份礼物的祝福文案
-   直接把引号里的内容换成你想说的话即可（保留两边的英文引号与结尾分号）。
-   想换行时可以使用 \n，例如："第一行\n第二行"。
-   ============================================================ */
-const giftText1 = "原来你还真有耐心刷卡拆礼物，\n哼哼，凭截图我可以请你喝奶茶\n要不要?不要算了";
+const giftText1 = "原来你还真有耐心刷卡\n哼哼，要不要喝奶茶？\n我请你";
 const giftText2 = "恭喜你开到了狗屎屁";
 const giftText3 = "我是圣诞老人🎅\n可以满足你一个愿望\n哼哼╭(╯^╰)╮";
 
@@ -976,7 +971,7 @@ const giftText3 = "我是圣诞老人🎅\n可以满足你一个愿望\n哼哼�
   }
 
   /* 页面顶部由 Canvas 粒子绘制的祝福语 */
-  var TITLE_TEXT = "Merry Christmas 鸭梨";
+  var TITLE_TEXT = "Merry Christmas 鸭梨🍐";
 
   /* ============================================================
      一、礼物盒交互（沿用原有逻辑：单开、切换自动收起、再次点击收起）
